@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @vahid2f
 - 👀 I’m interested in Programming , Network and Computer.
-- 🌱 I’m currently learning Asp.net Core 6.
+- 🌱 I’m currently learning Asp.net Core.
 - 💞️ I’m looking to collaborate on IT companies.
 - 📫 How to reach me vahid2f@yahoo.com or vahid2fa@gmail.com .
 
